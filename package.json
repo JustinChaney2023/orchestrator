@@ -1,0 +1,17 @@
+{
+  "name": "permanent-swarm-orchestrator",
+  "version": "0.1.0",
+  "description": "Local swarm coding orchestrator for coordinating CLI coding agents across isolated worktrees.",
+  "type": "module",
+  "bin": {
+    "orchestrator": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --test tests/**/*.test.ts",
+    "doctor": "node src/cli.ts doctor"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "license": "UNLICENSED"
+}

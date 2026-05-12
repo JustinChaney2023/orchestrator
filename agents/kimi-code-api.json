@@ -1,0 +1,10 @@
+{
+  "name": "kimi-code",
+  "adapter": "kimi-code-api",
+  "authMode": "apiKey",
+  "protocol": "openai",
+  "baseUrlEnv": "KIMI_CODE_OPENAI_BASE_URL",
+  "model": "kimi-for-coding",
+  "apiKeyEnv": "KIMI_CODE_API_KEY",
+  "enabled": false
+}
